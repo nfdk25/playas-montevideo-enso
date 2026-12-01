@@ -1,0 +1,252 @@
+{
+  "cobertura": {
+    "desde": "2011-01-02",
+    "hasta": "2026-11-23",
+    "muestras": 27545,
+    "puntos": 22,
+    "muestras_sin_oni": 261
+  },
+  "salinidad_mediana_por_costa": {
+    "Este": 11.9,
+    "Oeste": 5.0
+  },
+  "validacion_mg5": {
+    "filas_oficiales": 424,
+    "pct_coincide_1pct": 98.6
+  },
+  "aptitud": {
+    "evaluaciones": 15404,
+    "pct_no_apta_total": 22.5,
+    "por_costa": {
+      "Este": 20.6,
+      "Oeste": 26.3
+    },
+    "desde_resolucion_1136_26": 32.7,
+    "n_desde_resolucion": 734,
+    "peor_punto": "Santa Catalina (SC)",
+    "peor_punto_pct": 60.4,
+    "mejor_punto": "Puerto Del Buceo (PPB)",
+    "mejor_punto_pct": 0.0
+  },
+  "aptitud_por_mes": {
+    "1": 8.3,
+    "2": 8.5,
+    "3": 11.2,
+    "4": 23.4,
+    "5": 31.8,
+    "6": 37.5,
+    "7": 53.2,
+    "8": 47.2,
+    "9": 39.7,
+    "10": 27.1,
+    "11": 20.9,
+    "12": 13.5
+  },
+  "aptitud_verano_enso": {
+    "n_veranos": 15,
+    "pct_no_apta_media_por_fase": {
+      "El Niño": 16.5,
+      "Neutral": 8.1,
+      "La Niña": 6.9
+    },
+    "veranos_por_fase": {
+      "El Niño": 5,
+      "Neutral": 6,
+      "La Niña": 4
+    },
+    "spearman_oni_vs_no_apta": 0.571,
+    "p_spearman": 0.026063193376362856,
+    "mannwhitney_nino_vs_nina_p": 0.1111111111111111,
+    "OR_el_nino_vs_neutral": 2.89,
+    "OR_el_nino_vs_neutral_ic95": [
+      1.62,
+      5.16
+    ],
+    "OR_el_nino_vs_neutral_p": 0.0003122796031844899,
+    "n_evaluaciones": 7344
+  },
+  "lluvia": {
+    "enterococos": {
+      "variable": "enterococos",
+      "n_sin_lluvia": 15773,
+      "n_con_lluvia": 3062,
+      "mg_sin_lluvia": 64.0,
+      "mg_con_lluvia": 221.2,
+      "ratio_mg_crudo": 3.46,
+      "pct_sobre_500_sin": 9.9,
+      "pct_sobre_500_con": 30.8,
+      "mannwhitney_p": 3.964091163456895e-258,
+      "ratio_ajustado": 3.44,
+      "ratio_ajustado_ic95": [
+        3.0,
+        3.95
+      ],
+      "ols_p": 2.873728916499956e-68,
+      "n_dias_cluster": 1532
+    },
+    "coliformes": {
+      "variable": "coliformes",
+      "n_sin_lluvia": 20790,
+      "n_con_lluvia": 3677,
+      "mg_sin_lluvia": 141.1,
+      "mg_con_lluvia": 470.8,
+      "ratio_mg_crudo": 3.34,
+      "pct_sobre_500_sin": 22.9,
+      "pct_sobre_500_con": 49.1,
+      "mannwhitney_p": 8.983397538737142e-301,
+      "ratio_ajustado": 3.16,
+      "ratio_ajustado_ic95": [
+        2.77,
+        3.6
+      ],
+      "ols_p": 1.2738951189284695e-66,
+      "n_dias_cluster": 1517
+    }
+  },
+  "coliformes_vs_enterococos": {
+    "n_pares": 18933,
+    "spearman_rho": 0.821,
+    "p": 0.0,
+    "rho_sin_lluvia": 0.807,
+    "rho_con_lluvia": 0.84,
+    "ratio_mediano_col_ent": 2.39
+  },
+  "salinidad_enso": {
+    "por_fase": {
+      "La Niña": {
+        "meses": 42,
+        "anom_media_psu": 3.14,
+        "ic95": [
+          1.92,
+          4.39
+        ]
+      },
+      "Neutral": {
+        "meses": 93,
+        "anom_media_psu": 0.34,
+        "ic95": [
+          -0.45,
+          1.16
+        ]
+      },
+      "El Niño": {
+        "meses": 52,
+        "anom_media_psu": -2.15,
+        "ic95": [
+          -3.36,
+          -0.86
+        ]
+      }
+    },
+    "kruskal_p": 1.0773305480967601e-07,
+    "nino_vs_nina_mannwhitney_p": 2.3707270516179866e-07,
+    "diferencia_nino_menos_nina_psu": -5.29
+  },
+  "salinidad_oni_mejor_rezago": {
+    "lag_meses": 2.0,
+    "n_meses": 189.0,
+    "pendiente_psu_por_unidad_oni": -2.78,
+    "ic95_bajo": -3.51,
+    "ic95_alto": -2.05,
+    "p_hac": 7.583912756687183e-14,
+    "spearman_rho": -0.505
+  },
+  "cianobacterias_por_fase": {
+    "La Niña": {
+      "n_muestras": 5563,
+      "pct_floracion": 4.58
+    },
+    "Neutral": {
+      "n_muestras": 6512,
+      "pct_floracion": 10.86
+    },
+    "El Niño": {
+      "n_muestras": 6097,
+      "pct_floracion": 17.76
+    }
+  },
+  "cianobacterias_logit": {
+    "n": 18172,
+    "n_clusters_mes": 93,
+    "OR_el_nino_vs_neutral": 1.9,
+    "OR_el_nino_vs_neutral_ic95": [
+      1.1,
+      3.27
+    ],
+    "OR_el_nino_vs_neutral_p": 0.020841904525426308,
+    "OR_la_nina_vs_neutral": 0.4,
+    "OR_la_nina_vs_neutral_ic95": [
+      0.21,
+      0.77
+    ],
+    "OR_la_nina_vs_neutral_p": 0.0057720048613588695,
+    "OR_por_psu_salinidad": 0.857,
+    "OR_por_psu_salinidad_ic95": [
+      0.829,
+      0.886
+    ],
+    "OR_por_psu_salinidad_p": 7.223223226510704e-20
+  },
+  "cianobacterias_temporadas": {
+    "n_temporadas": 14,
+    "spearman_oni_vs_floracion": 0.574,
+    "p_oni": 0.03197081397639697,
+    "spearman_salanom_vs_floracion": -0.78,
+    "p_sal": 0.0009944938002309496
+  },
+  "cadena_oni_salinidad_floracion": {
+    "n_temporadas": 14,
+    "rho_oni_salinidad": -0.84,
+    "p_oni_salinidad": 0.00015973775917452895,
+    "rho_salinidad_floracion": -0.78,
+    "rho_oni_floracion": 0.57,
+    "r2_aprox_oni_explica_salinidad": 0.71
+  },
+  "fase_enso_2026": [
+    {
+      "periodo": "2026-01",
+      "oni": "-0.39",
+      "fase": "Neutral"
+    },
+    {
+      "periodo": "2026-02",
+      "oni": "-0.21",
+      "fase": "Neutral"
+    },
+    {
+      "periodo": "2026-03",
+      "oni": "0.11",
+      "fase": "Neutral"
+    },
+    {
+      "periodo": "2026-04",
+      "oni": "0.46",
+      "fase": "Neutral"
+    },
+    {
+      "periodo": "2026-05",
+      "oni": "0.95",
+      "fase": "El Niño"
+    },
+    {
+      "periodo": "2026-06",
+      "oni": "1.39",
+      "fase": "El Niño"
+    },
+    {
+      "periodo": "2026-07",
+      "oni": "1.8",
+      "fase": "El Niño"
+    },
+    {
+      "periodo": "2026-08",
+      "oni": "2.16",
+      "fase": "El Niño"
+    },
+    {
+      "periodo": "2026-09",
+      "oni": "2.46",
+      "fase": "El Niño"
+    }
+  ]
+}
