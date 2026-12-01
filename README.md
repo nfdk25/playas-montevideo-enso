@@ -110,4 +110,4 @@ Python · pandas · SciPy · statsmodels (OLS con clusters, HAC, logit) · matpl
 
 ---
 
-**Autor:** Néstor F. Domínguez · Contador Público · MSc Data Science (en curso) · Docente de Analítica de Datos (UCU)
+**Autor:** Néstor Fabian Domínguez · Contador Público · MSc Data Science (en curso)
